@@ -34,6 +34,16 @@
 提交到远程库
 * $git push origin [master|分支] 提交到远程库到指定分支，可以是master或其他分支
 
+### 分支管理
+创建分支
+* $git checkout -b [分支] 创建分支
+
+切换分支
+* $git checkout [分支] 切换分支
+
+Code Review
+* 在github上设置pull request
+
 ## Git基本使用规范流程
 * http://blog.jobbole.com/88955/
 
