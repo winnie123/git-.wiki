@@ -19,3 +19,6 @@
 ### 客户端clone项目
 * 安装Git
 * git clone [UserName]@[ip]:[E:/Git/res]
+
+### 参考资料
+http://blog.csdn.net/marcus_x/article/details/11709461
